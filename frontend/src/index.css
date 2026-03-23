@@ -1,0 +1,47 @@
+body {
+  font-family: Arial;
+  background: #f5f6fa;
+}
+
+.app {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  width: 420px;
+  margin: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.signature {
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+}
+
+button {
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.success {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  width: 400px;
+  margin: auto;
+}
